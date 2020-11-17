@@ -22,6 +22,8 @@ material: Marine grade Stainless Steel 316L
 
 color: Stainless steel
 
+
+
 particular features: 
 - Acid etched alphabet letters 4 rows --> 4 letters --> 1 seed word on each disk
 - Recoverable alphabet position
@@ -33,6 +35,8 @@ particular features:
 material: Marine grade Stainless Steel 316L
 
 colors: Stainless steel
+
+Seed engraving method: automatic center punch
 
 features: 
 - Compaction ring
@@ -60,3 +64,10 @@ holding system: One-way screw rivet - screw glue applied on the thread
 
 feature: 
 - Decorative head - CNC cut
+
+## Photos
+![](https://cdn.shopify.com/s/files/1/0282/4588/5016/files/200618_04_punch.jpg?v=1592828488)
+![](https://cdn.shopify.com/s/files/1/0282/4588/5016/files/200618_02a_ringopen.jpg?v=1593180472)
+![](https://cdn.shopify.com/s/files/1/0282/4588/5016/files/200810_escargot_disksA.jpg?v=1597072013)
+![](https://cdn.shopify.com/s/files/1/0282/4588/5016/files/00_shop_zoom1.jpg?v=1597068996)
+![](https://cdn.shopify.com/s/files/1/0282/4588/5016/files/200810_zoom_disks.jpg?v=1597068913)
