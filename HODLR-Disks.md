@@ -10,39 +10,53 @@ https://hodlr.swiss
 **HODLR is constantly improving its products overtime, through each iteration.**
 
 ## HODLR Disks - Version 1.0
-## From October 2020 to present - In Stock
+Produced from October 2020 to present
+
+### Concerned products: 
+HODLR Disks Classic edition
+
 
 ### Disks
 
 material: Marine grade Stainless Steel 316L
 
-colors: Stainless steel
+color: Stainless steel
 
-features
-
+particular features: 
+- Acid etched alphabet letters 4 rows --> 4 letters --> 1 seed word on each disk
+- Recoverable alphabet position
+- Double numbering of each disk from 01 to 24 - acid etched 0.1-0.15mm
+- Brushed backsides
 
 ### Shell
 
 material: Marine grade Stainless Steel 316L
 
-colors:
+colors: Stainless steel
 
-features 
+features: 
+- Compaction ring
+- Socket screw locking system
+- Threshold and seed recovery scheme parameters area - marked on the inside
+- Seed name / ID area - marked on the outside
+- Magnet slot on bottom plate
+- CNC engraved logo on top plate
 
+### Magnet
+
+material: Neodymium
+
+color: Nickel plated - silver like
+
+strength: 2.9 kg / 6.4 lb
 
 ### Rivet
 
 material: Marine grade Stainless Steel 316L
 
-colors:
+colors: Stainless steel
 
-holds with:
+holding system: One-way screw rivet - screw glue applied on the thread
 
-
-### Magnet
-
-material:
-
-color:
-
-strength:
+feature: 
+- Decorative head - CNC cut
