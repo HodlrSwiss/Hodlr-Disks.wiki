@@ -1,31 +1,47 @@
-# This page lists and report HODLR Disks product development state. It is an information ledger about past & present versions.
+# HODLR Disks product development
 
-HODLR is always looking forward to make its products better through each iteration.
+HODLR Disks is a stainless steel cold storage mnemonic seed backup tool. More information can be found on 
+
+https://hodlr.swiss 
+(note: ".swiss" domains are regulated by Switzerland's laws and can only be claimed by businesses registered in Swiss commercial register or holders of a Swiss registered trademark)
+
+**This page lists and report HODLR Disks product development state. It is an information ledger about past & present versions.**
+**HODLR is constantly improving its products overtime, through each iteration.**
 
 ## HODLR Disks - Version 1.0
+## From October 2020 to present - In Stock
 
 ### Disks
 
-material: 
+material: Marine grade Stainless Steel 316L
 
-colors:
+colors: Stainless steel
 
-features: 
+features
 
 
 ### Shell
 
-material: 
+material: Marine grade Stainless Steel 316L
 
 colors:
 
-features: 
+features 
 
 
 ### Rivet
 
-material: 
+material: Marine grade Stainless Steel 316L
 
 colors:
 
-features: 
+holds with:
+
+
+### Magnet
+
+material:
+
+color:
+
+strength:
