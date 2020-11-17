@@ -1,7 +1,7 @@
 # HODLR Disks product development
 
 **This wiki lists and reports HODLR Disks product development states. It is an information ledger about past & present versions.**
-**HODLR is constantly improving its products overtime, through each iteration.**
+**HODLR is constantly improving its products overtime. Each iteration of HODLR Disks is detailed here.**
 
 HODLR Disks is a stainless steel cold storage mnemonic seed backup tool. More information can be found on 
 
