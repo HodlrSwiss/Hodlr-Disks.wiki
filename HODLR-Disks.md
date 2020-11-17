@@ -1,7 +1,7 @@
 HODLR Disks is a stainless steel cold storage mnemonic seed backup tool. More information can be found on 
 
 https://hodlr.swiss 
-(note: ".swiss" domains are regulated by Switzerland's laws and can only be claimed by businesses registered in Swiss commercial register or holders of a Swiss registered trademark)
+(note: ".swiss" domains are regulated by Switzerland's laws and can only be claimed by businesses registered in Switzerland's commercial register or holders of a Swiss registered trademark)
 
 
 # HODLR Disks product development
