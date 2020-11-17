@@ -1,1 +1,1 @@
-![](https://cdn.shopify.com/s/files/1/0282/4588/5016/files/180910_hodlr_logoB.png?v=1605625796)
+![](https://cdn.shopify.com/s/files/1/0282/4588/5016/files/200419_hodlr_logo_200px_ee0ee4d5-bccb-46fc-8b42-af94519bdd7d.png?v=1592366066)
