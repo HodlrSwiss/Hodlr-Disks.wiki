@@ -13,5 +13,5 @@ https://hodlr.swiss *
 
 
 ***
-_*note: ".swiss" domains are regulated by Switzerland's laws and can only be claimed by businesses registered in Switzerland's commercial register or holders of a Swiss registered trademark._
+_*note: ".swiss" domains are regulated by Switzerland's law and can only be claimed by businesses registered in Switzerland's commercial register or holders of a Swiss registered trademark._
 
