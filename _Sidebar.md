@@ -1,1 +1,2 @@
 ![](https://cdn.shopify.com/s/files/1/0282/4588/5016/files/banner-mobile_f186f441-f0e0-4884-8d5a-229f084069de.jpg?v=1597142488)
+![](https://cdn.shopify.com/s/files/1/0282/4588/5016/files/200419_hodlr_logo_200px_ee0ee4d5-bccb-46fc-8b42-af94519bdd7d.png?v=1592366066)
