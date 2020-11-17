@@ -10,3 +10,5 @@ https://hodlr.swiss *
 *note: ".swiss" domains are regulated by Switzerland's laws and can only be claimed by businesses registered in Switzerland's commercial register or holders of a Swiss registered trademark.
 
 
+### Version list
+[HODLR Disks - Version 1.0](https://github.com/HodlrSwiss/Hodlr-Disks/wiki/HODLR-Disks---Version-1.0)
