@@ -1,1 +1,12 @@
-Welcome to the Hodlr-Disks wiki!
+# HODLR Disks product development
+
+**This wiki lists and reports HODLR Disks product development states. It is an information ledger about past & present versions.**
+**HODLR is constantly improving its products overtime, through each iteration.**
+
+HODLR Disks is a stainless steel cold storage mnemonic seed backup tool. More information can be found on 
+
+https://hodlr.swiss *
+
+*note: ".swiss" domains are regulated by Switzerland's laws and can only be claimed by businesses registered in Switzerland's commercial register or holders of a Swiss registered trademark.
+
+
