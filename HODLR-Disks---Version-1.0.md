@@ -13,7 +13,7 @@ material: Marine grade Stainless Steel 316L
 color: Stainless steel
 
 particular features: 
-- Designed to be joint together at all time and hard to disunite (cf. "Rivet")
+- Joint together at all time
 - Acid etched alphabet letters 4 rows --> 4 letters --> 1 seed word on each disk
 - Recoverable alphabet position
 - Double numbering of each disk from 01 to 24 - acid etched 0.1-0.15mm
