@@ -7,7 +7,7 @@ HODLR Disks is a stainless steel cold storage mnemonic seed backup tool. More in
 
 https://hodlr.swiss *
 
-Information on these pages is for informational purposes only and meant to give reliable insight on our products. Please note that HODLR Disks design is internationally registered can cannot be reproduced without prior authorisation form HODLR GmbH.
+Information on these pages is for informational purposes only and meant to give reliable insight on our products. Please note that HODLR Disks design is internationally registered and cannot be reproduced without prior authorisation form HODLR GmbH.
 
 ### Version list
 [HODLR Disks - Version 1.0](https://github.com/HodlrSwiss/Hodlr-Disks/wiki/HODLR-Disks---Version-1.0)
