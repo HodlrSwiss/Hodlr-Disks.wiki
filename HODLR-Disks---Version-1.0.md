@@ -4,7 +4,7 @@ Produced from October 2020 to present
 
 ### Concerned products: 
 HODLR Disks Classic edition
-
+[Go to the shop -->](https://hodlr.swiss/collections/shop)
 
 ### Disks
 
