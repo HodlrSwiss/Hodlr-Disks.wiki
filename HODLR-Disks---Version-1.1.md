@@ -3,7 +3,7 @@
 Produced from November 2020 to present
 
 ### Concerned products: 
-HODLR Disks Bitcoin Limited edition
+HODLR Disks Bitcoin Limited edition [Go to the shop -->](https://hodlr.swiss/collections/shop)
 
 Major improvements on this version: 
 - Bottom washer removed for --> overall better look + easier opening + slightly better compaction resistance
