@@ -14,6 +14,7 @@ Information on these pages is for informational purposes only and meant to give 
 
 [HODLR Disks - Version 1.1](https://github.com/HodlrSwiss/Hodlr-Disks/wiki/HODLR-Disks---Version-1.1)
 
+[Go to the shop -->](https://hodlr.swiss/collections/shop)
 ***
 _*note: ".swiss" domains are regulated by Switzerland's law. It can only be claimed by businesses registered in the national commercial register or by Swiss registered trademarks._
 
