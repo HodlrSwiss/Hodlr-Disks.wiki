@@ -60,7 +60,6 @@ feature:
 ![](https://cdn.shopify.com/s/files/1/0282/4588/5016/files/201121_SPECS.jpg?v=1606071328)
 ![](https://cdn.shopify.com/s/files/1/0282/4588/5016/files/200618_02a_ringopen.jpg?v=1593180472)
 ![](https://cdn.shopify.com/s/files/1/0282/4588/5016/files/200618_04_punch.jpg?v=1592828488)
-![](https://cdn.shopify.com/s/files/1/0282/4588/5016/files/200810_zoom_disks.jpg?v=1597068913)
 ![](https://cdn.shopify.com/s/files/1/0282/4588/5016/files/201120_shares2.jpg?v=1606089767)
 ![](https://cdn.shopify.com/s/files/1/0282/4588/5016/files/200621_wrench_SQ_5cbca1aa-a8e1-4b6f-b64d-a0d748a4c94f.jpg?v=1606168278)
 ![](https://cdn.shopify.com/s/files/1/0282/4588/5016/files/201120_back_33cddc1e-ac95-45ab-b01a-221bd20a7c28.jpg?v=1606166738)
