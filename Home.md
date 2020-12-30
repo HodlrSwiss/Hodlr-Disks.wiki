@@ -14,9 +14,9 @@ Information on these pages is for informational purposes only and meant to give 
 
 [HODLR Disks BTC Limited - Version 1.1](https://github.com/HodlrSwiss/Hodlr-Disks/wiki/HODLR-Disks---Version-1.1)
 
-[HODLR Disks Classic - Version 2.0](https://github.com/HodlrSwiss/Hodlr-Disks/wiki/HODLR-Disks---Version-1.0)
+[HODLR Disks Classic - Version 2.0](https://github.com/HodlrSwiss/Hodlr-Disks/wiki/HODLR-Disks-Classic-Version-2.0)
 
-[HODLR Disks BTC - Version 2.0](https://github.com/HodlrSwiss/Hodlr-Disks/wiki/HODLR-Disks---Version-1.1)
+[HODLR Disks BTC - Version 2.0](https://github.com/HodlrSwiss/Hodlr-Disks/wiki/HODLR-Disks-BTC-Version-2.0)
 
 [Go to the shop -->](https://hodlr.swiss/collections/shop)
 ***
