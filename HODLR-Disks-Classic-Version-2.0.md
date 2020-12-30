@@ -1,6 +1,6 @@
 
-## HODLR Disks - Version 2.0
-Produced from December 2020 to present
+## Production and availability
+Produced from December 2020 to present - Pre-orders open now
 
 ### Concerned products: 
 HODLR Disks Classic Edition [Go to product -->](https://hodlr.swiss/products/hodlr-disks-classic)
