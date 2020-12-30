@@ -1,6 +1,6 @@
 
-## HODLR Disks - Version 1.0
-Produced from November 2020 to present
+## Production and availability
+Produced from November 2020 to December 2020 - Not available anymore
 
 ### Concerned products: 
 HODLR Disks Bitcoin Limited edition [Go to the shop -->](https://hodlr.swiss/collections/shop)
